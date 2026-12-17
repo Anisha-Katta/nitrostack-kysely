@@ -1,0 +1,389 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.21.3
+2 info using node@v26.15.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Anisha\Documents\projex\nitrostack-kysely\.npmrc
+5 silly config load:file:C:\Users\Anisha\.npmrc
+6 silly config load:file:C:\Users\Anisha\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install kysely pg
+8 verbose argv "install" "kysely" "pg" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\Anisha\Documents\projex\nitrostack-kysely\.npm-cache\_logs\2026-12-17T06_37_33_585Z-
+10 verbose logfile C:\Users\Anisha\Documents\projex\nitrostack-kysely\.npm-cache\_logs\2026-12-17T06_37_33_585Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4395630592 maxSize:1098907648 maxEntrySize:549453824
+13 silly idealTree buildDeps
+14 silly fetch manifest kysely@*
+15 silly packumentCache full:https://registry.npmjs.org/kysely cache-miss
+16 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+17 http fetch GET 200 https://registry.npmjs.org/kysely 453ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/kysely set size:undefined disposed:false
+19 silly fetch manifest pg@*
+20 silly packumentCache full:https://registry.npmjs.org/pg cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/npm 591ms
+22 http fetch GET 200 https://registry.npmjs.org/pg 195ms (cache miss)
+23 silly packumentCache full:https://registry.npmjs.org/pg set size:undefined disposed:false
+24 silly placeDep ROOT kysely@0.29.9 OK for: nitrostack-kysely@0.0.1 want: *
+25 silly placeDep ROOT pg@8.23.1 OK for: nitrostack-kysely@0.0.1 want: *
+26 silly fetch manifest pgpass@1.0.5
+27 silly packumentCache full:https://registry.npmjs.org/pgpass cache-miss
+28 silly fetch manifest pg-pool@^3.14.0
+29 silly packumentCache full:https://registry.npmjs.org/pg-pool cache-miss
+30 silly fetch manifest pg-types@2.2.0
+31 silly packumentCache full:https://registry.npmjs.org/pg-types cache-miss
+32 silly fetch manifest pg-protocol@^1.16.1
+33 silly packumentCache full:https://registry.npmjs.org/pg-protocol cache-miss
+34 silly fetch manifest pg-connection-string@^2.14.1
+35 silly packumentCache full:https://registry.npmjs.org/pg-connection-string cache-miss
+36 silly fetch manifest pg-cloudflare@^1.4.1
+37 silly packumentCache full:https://registry.npmjs.org/pg-cloudflare cache-miss
+38 http fetch GET 200 https://registry.npmjs.org/pgpass 158ms (cache miss)
+39 silly packumentCache full:https://registry.npmjs.org/pgpass set size:undefined disposed:false
+40 http fetch GET 200 https://registry.npmjs.org/pg-pool 173ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/pg-pool set size:undefined disposed:false
+42 http fetch GET 200 https://registry.npmjs.org/pg-protocol 219ms (cache miss)
+43 silly packumentCache full:https://registry.npmjs.org/pg-protocol set size:undefined disposed:false
+44 http fetch GET 200 https://registry.npmjs.org/pg-connection-string 229ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/pg-connection-string set size:undefined disposed:false
+46 http fetch GET 200 https://registry.npmjs.org/pg-types 281ms (cache miss)
+47 silly packumentCache full:https://registry.npmjs.org/pg-types set size:undefined disposed:false
+48 http fetch GET 200 https://registry.npmjs.org/pg-cloudflare 292ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/pg-cloudflare set size:undefined disposed:false
+50 silly fetch manifest pg@>=8.0
+51 silly packumentCache full:https://registry.npmjs.org/pg cache-miss
+52 http cache https://registry.npmjs.org/pg 22ms (cache hit)
+53 silly packumentCache full:https://registry.npmjs.org/pg set size:484837 disposed:false
+54 silly fetch manifest pg-native@>=3.0.1
+55 silly packumentCache full:https://registry.npmjs.org/pg-native cache-miss
+56 http fetch GET 200 https://registry.npmjs.org/pg-native 89ms (cache miss)
+57 silly packumentCache full:https://registry.npmjs.org/pg-native set size:undefined disposed:false
+58 silly placeDep ROOT pg-cloudflare@1.4.1 OK for: pg@8.23.1 want: ^1.4.1
+59 silly placeDep ROOT pg-connection-string@2.14.1 OK for: pg@8.23.1 want: ^2.14.1
+60 silly placeDep ROOT pg-pool@3.14.0 OK for: pg@8.23.1 want: ^3.14.0
+61 silly placeDep ROOT pg-protocol@1.16.1 OK for: pg@8.23.1 want: ^1.16.1
+62 silly placeDep ROOT pg-types@2.2.0 OK for: pg@8.23.1 want: 2.2.0
+63 silly placeDep ROOT pgpass@1.0.5 OK for: pg@8.23.1 want: 1.0.5
+64 silly fetch manifest pg-int8@1.0.1
+65 silly packumentCache full:https://registry.npmjs.org/pg-int8 cache-miss
+66 silly fetch manifest postgres-date@~1.0.4
+67 silly packumentCache full:https://registry.npmjs.org/postgres-date cache-miss
+68 silly fetch manifest postgres-array@~2.0.0
+69 silly packumentCache full:https://registry.npmjs.org/postgres-array cache-miss
+70 silly fetch manifest postgres-bytea@~1.0.0
+71 silly packumentCache full:https://registry.npmjs.org/postgres-bytea cache-miss
+72 silly fetch manifest postgres-interval@^1.1.0
+73 silly packumentCache full:https://registry.npmjs.org/postgres-interval cache-miss
+74 silly fetch manifest split2@^4.1.0
+75 silly packumentCache full:https://registry.npmjs.org/split2 cache-miss
+76 http fetch GET 200 https://registry.npmjs.org/postgres-interval 101ms (cache miss)
+77 silly packumentCache full:https://registry.npmjs.org/postgres-interval set size:undefined disposed:false
+78 http fetch GET 200 https://registry.npmjs.org/pg-int8 117ms (cache miss)
+79 silly packumentCache full:https://registry.npmjs.org/pg-int8 set size:undefined disposed:false
+80 http fetch GET 200 https://registry.npmjs.org/split2 121ms (cache miss)
+81 silly packumentCache full:https://registry.npmjs.org/split2 set size:undefined disposed:false
+82 http fetch GET 200 https://registry.npmjs.org/postgres-bytea 123ms (cache miss)
+83 silly packumentCache full:https://registry.npmjs.org/postgres-bytea set size:undefined disposed:false
+84 http fetch GET 200 https://registry.npmjs.org/postgres-date 127ms (cache miss)
+85 silly packumentCache full:https://registry.npmjs.org/postgres-date set size:undefined disposed:false
+86 http fetch GET 200 https://registry.npmjs.org/postgres-array 134ms (cache miss)
+87 silly packumentCache full:https://registry.npmjs.org/postgres-array set size:undefined disposed:false
+88 silly placeDep ROOT pg-int8@1.0.1 OK for: pg-types@2.2.0 want: 1.0.1
+89 silly placeDep ROOT postgres-array@2.0.0 OK for: pg-types@2.2.0 want: ~2.0.0
+90 silly placeDep ROOT postgres-bytea@1.0.1 OK for: pg-types@2.2.0 want: ~1.0.0
+91 silly placeDep ROOT postgres-date@1.0.7 OK for: pg-types@2.2.0 want: ~1.0.4
+92 silly placeDep ROOT postgres-interval@1.2.0 OK for: pg-types@2.2.0 want: ^1.1.0
+93 silly fetch manifest xtend@^4.0.0
+94 silly packumentCache full:https://registry.npmjs.org/xtend cache-miss
+95 http fetch GET 200 https://registry.npmjs.org/xtend 50ms (cache miss)
+96 silly packumentCache full:https://registry.npmjs.org/xtend set size:undefined disposed:false
+97 silly placeDep ROOT split2@4.2.0 OK for: pgpass@1.0.5 want: ^4.1.0
+98 silly placeDep ROOT xtend@4.0.2 OK for: postgres-interval@1.2.0 want: ^4.0.0
+99 silly reify mark retired [
+99 silly reify   'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\$app'
+99 silly reify ]
+100 silly reify mark retired [
+100 silly reify   'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\yaml',
+100 silly reify   'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\.bin\\yaml',
+100 silly reify   'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\.bin\\yaml.cmd',
+100 silly reify   'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\.bin\\yaml.ps1'
+100 silly reify ]
+101 silly reify moves {
+101 silly reify   'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\$app': 'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\.$app-J3hygR1K',
+101 silly reify   'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\yaml': 'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\.yaml-w2zJz6y9',
+101 silly reify   'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\.bin\\yaml': 'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\.bin\\.yaml-CSZVfEZq',
+101 silly reify   'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\.bin\\yaml.cmd': 'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\.bin\\.yaml.cmd-skG8ndPq',
+101 silly reify   'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\.bin\\yaml.ps1': 'C:\\Users\\Anisha\\Documents\\projex\\nitrostack-kysely\\node_modules\\.bin\\.yaml.ps1-h5MlOmRu'
+101 silly reify }
+102 silly audit bulk request {
+102 silly audit   '@cacheable/memory': [ '2.2.0' ],
+102 silly audit   '@cacheable/utils': [ '2.5.0' ],
+102 silly audit   '@eslint-community/eslint-utils': [ '4.10.1' ],
+102 silly audit   'eslint-visitor-keys': [ '3.4.3', '5.0.1', '4.2.1' ],
+102 silly audit   '@eslint-community/regexpp': [ '4.12.4' ],
+102 silly audit   '@eslint/config-array': [ '0.23.7' ],
+102 silly audit   '@eslint/config-helpers': [ '0.7.0' ],
+102 silly audit   '@eslint/core': [ '1.2.1' ],
+102 silly audit   '@eslint/js': [ '10.0.1' ],
+102 silly audit   '@eslint/object-schema': [ '3.0.5' ],
+102 silly audit   '@eslint/plugin-kit': [ '0.7.3' ],
+102 silly audit   '@humanfs/core': [ '0.19.2' ],
+102 silly audit   '@humanfs/node': [ '0.16.8' ],
+102 silly audit   '@humanfs/types': [ '0.15.0' ],
+102 silly audit   '@humanwhocodes/module-importer': [ '1.0.1' ],
+102 silly audit   '@humanwhocodes/retry': [ '0.4.3' ],
+102 silly audit   '@isaacs/nonrecursive-glob-match': [ '1.1.0' ],
+102 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+102 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+102 silly audit   '@jridgewell/resolve-uri': [ '3.1.3' ],
+102 silly audit   '@jridgewell/sourcemap-codec': [ '1.6.0' ],
+102 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+102 silly audit   '@keyv/bigmap': [ '1.3.1' ],
+102 silly audit   '@keyv/serialize': [ '1.1.1' ],
+102 silly audit   '@oxc-project/types': [ '0.163.0' ],
+102 silly audit   '@polka/url': [ '1.0.0-next.29' ],
+102 silly audit   '@rolldown/binding-android-arm-eabi': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-android-arm64': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-darwin-arm64': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-darwin-x64': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-freebsd-x64': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-linux-arm-gnueabihf': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-linux-arm64-gnu': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-linux-arm64-musl': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-linux-ppc64-gnu': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-linux-s390x-gnu': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-linux-x64-gnu': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-linux-x64-musl': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-openharmony-arm64': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-wasm32-wasi': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-win32-arm64-msvc': [ '1.5.1' ],
+102 silly audit   '@rolldown/binding-win32-x64-msvc': [ '1.5.1' ],
+102 silly audit   '@rolldown/pluginutils': [ '1.1.2' ],
+102 silly audit   '@standard-schema/spec': [ '1.1.0' ],
+102 silly audit   '@sveltejs/acorn-typescript': [ '1.0.13' ],
+102 silly audit   '@sveltejs/adapter-auto': [ '8.0.1' ],
+102 silly audit   '@sveltejs/kit': [ '3.5.3' ],
+102 silly audit   '@sveltejs/load-config': [ '0.2.4' ],
+102 silly audit   '@sveltejs/vite-plugin-svelte': [ '7.3.3' ],
+102 silly audit   '@types/estree': [ '1.0.11' ],
+102 silly audit   '@types/json-schema': [ '7.0.15' ],
+102 silly audit   '@types/node': [ '26.6.12' ],
+102 silly audit   '@typescript-eslint/eslint-plugin': [ '8.76.0' ],
+102 silly audit   ignore: [ '7.0.18', '5.3.2' ],
+102 silly audit   '@typescript-eslint/parser': [ '8.76.0' ],
+102 silly audit   '@typescript-eslint/project-service': [ '8.76.0' ],
+102 silly audit   '@typescript-eslint/scope-manager': [ '8.76.0' ],
+102 silly audit   '@typescript-eslint/tsconfig-utils': [ '8.76.0' ],
+102 silly audit   '@typescript-eslint/type-utils': [ '8.76.0' ],
+102 silly audit   '@typescript-eslint/types': [ '8.76.0' ],
+102 silly audit   '@typescript-eslint/typescript-estree': [ '8.76.0' ],
+102 silly audit   '@typescript-eslint/utils': [ '8.76.0' ],
+102 silly audit   '@typescript-eslint/visitor-keys': [ '8.76.0' ],
+102 silly audit   acorn: [ '8.19.2' ],
+102 silly audit   'acorn-jsx': [ '5.3.2' ],
+102 silly audit   ajv: [ '6.15.0' ],
+102 silly audit   'aria-query': [ '5.3.1' ],
+102 silly audit   'axobject-query': [ '4.1.0' ],
+102 silly audit   'balanced-match': [ '4.0.4' ],
+102 silly audit   'brace-expansion': [ '5.1.5' ],
+102 silly audit   cacheable: [ '2.5.0' ],
+102 silly audit   chokidar: [ '4.0.3' ],
+102 silly audit   clsx: [ '2.1.1' ],
+102 silly audit   cookie: [ '2.0.2' ],
+102 silly audit   'cross-spawn': [ '7.1.2' ],
+102 silly audit   debug: [ '4.4.3' ],
+102 silly audit   'deep-is': [ '0.1.4' ],
+102 silly audit   'detect-libc': [ '2.1.2' ],
+102 silly audit   devalue: [ '6.0.4' ],
+102 silly audit   'escape-string-regexp': [ '4.0.0' ],
+102 silly audit   eslint: [ '10.17.0' ],
+102 silly audit   'eslint-config-prettier': [ '10.2.0' ],
+102 silly audit   'eslint-plugin-svelte': [ '3.24.1' ],
+102 silly audit   globals: [ '16.5.0', '17.15.0' ],
+102 silly audit   'eslint-scope': [ '9.1.3', '8.4.0' ],
+102 silly audit   'esm-env': [ '1.2.2' ],
+102 silly audit   espree: [ '11.2.0', '10.4.0' ],
+102 silly audit   esquery: [ '1.7.0' ],
+102 silly audit   esrap: [ '2.4.2' ],
+102 silly audit   esrecurse: [ '4.3.0' ],
+102 silly audit   estraverse: [ '5.3.0' ],
+102 silly audit   esutils: [ '2.0.3' ],
+102 silly audit   'fast-deep-equal': [ '3.1.3' ],
+102 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+102 silly audit   'fast-levenshtein': [ '2.0.6' ],
+102 silly audit   fdir: [ '6.5.0' ],
+102 silly audit   'file-entry-cache': [ '11.1.5' ],
+102 silly audit   'find-up': [ '5.0.0' ],
+102 silly audit   'flat-cache': [ '6.1.23' ],
+102 silly audit   flatted: [ '3.6.1' ],
+102 silly audit   fsevents: [ '2.3.3' ],
+102 silly audit   'glob-parent': [ '6.0.2' ],
+102 silly audit   hashery: [ '1.5.1' ],
+102 silly audit   hookified: [ '1.15.1', '2.2.0' ],
+102 silly audit   imurmurhash: [ '0.1.4' ],
+102 silly audit   'is-extglob': [ '2.1.1' ],
+102 silly audit   'is-glob': [ '4.0.3' ],
+102 silly audit   'is-reference': [ '3.0.3' ],
+102 silly audit   isexe: [ '2.0.0' ],
+102 silly audit   'json-schema-traverse': [ '0.4.1' ],
+102 silly audit   'json-stable-stringify-without-jsonify': [ '1.0.1' ],
+102 silly audit   keyv: [ '5.6.0' ],
+102 silly audit   'known-css-properties': [ '0.37.0' ],
+102 silly audit   levn: [ '0.4.1' ],
+102 silly audit   lightningcss: [ '1.33.0' ],
+102 silly audit   'lightningcss-android-arm64': [ '1.33.0' ],
+102 silly audit   'lightningcss-darwin-arm64': [ '1.33.0' ],
+102 silly audit   'lightningcss-darwin-x64': [ '1.33.0' ],
+102 silly audit   'lightningcss-freebsd-x64': [ '1.33.0' ],
+102 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.33.0' ],
+102 silly audit   'lightningcss-linux-arm64-gnu': [ '1.33.0' ],
+102 silly audit   'lightningcss-linux-arm64-musl': [ '1.33.0' ],
+102 silly audit   'lightningcss-linux-x64-gnu': [ '1.33.0' ],
+102 silly audit   'lightningcss-linux-x64-musl': [ '1.33.0' ],
+102 silly audit   'lightningcss-win32-arm64-msvc': [ '1.33.0' ],
+102 silly audit   'lightningcss-win32-x64-msvc': [ '1.33.0' ],
+102 silly audit   lilconfig: [ '2.1.0' ],
+102 silly audit   'locate-character': [ '3.0.0' ],
+102 silly audit   'locate-path': [ '6.0.0' ],
+102 silly audit   'magic-string': [ '1.5.1', '0.30.21' ],
+102 silly audit   minimatch: [ '11.0.13' ],
+102 silly audit   mri: [ '1.2.0' ],
+102 silly audit   mrmime: [ '2.0.1' ],
+102 silly audit   ms: [ '2.1.3' ],
+102 silly audit   nanoid: [ '3.3.20' ],
+102 silly audit   'napi-windows-process-start-time': [ '0.1.0' ],
+102 silly audit   'natural-compare': [ '1.4.0' ],
+102 silly audit   obug: [ '3.0.0' ],
+102 silly audit   optionator: [ '0.9.4' ],
+102 silly audit   'p-limit': [ '3.1.0' ],
+102 silly audit   'p-locate': [ '5.0.0' ],
+102 silly audit   'path-exists': [ '4.0.0' ],
+102 silly audit   'path-key': [ '3.1.1' ],
+102 silly audit   picocolors: [ '1.1.1' ],
+102 silly audit   picomatch: [ '4.0.7' ],
+102 silly audit   postcss: [ '8.5.35' ],
+102 silly audit   'postcss-load-config': [ '3.1.4' ],
+102 silly audit   yaml: [ '1.10.3' ],
+102 silly audit   'postcss-safe-parser': [ '7.1.0' ],
+102 silly audit   'postcss-scss': [ '4.0.9' ],
+102 silly audit   'postcss-selector-parser': [ '7.2.1' ],
+102 silly audit   'prelude-ls': [ '1.2.1' ],
+102 silly audit   prettier: [ '3.10.3' ],
+102 silly audit   'prettier-plugin-svelte': [ '4.2.0' ],
+102 silly audit   punycode: [ '2.3.1' ],
+102 silly audit   qified: [ '0.10.1' ],
+102 silly audit   readdirp: [ '4.1.2' ],
+102 silly audit   rolldown: [ '1.5.1' ],
+102 silly audit   sade: [ '1.8.1' ],
+102 silly audit   semver: [ '7.8.6' ],
+102 silly audit   'shebang-command': [ '2.0.0' ],
+102 silly audit   'shebang-regex': [ '3.0.0' ],
+102 silly audit   sirv: [ '3.0.2' ],
+102 silly audit   'source-map-js': [ '1.3.0' ],
+102 silly audit   svelte: [ '5.61.1' ],
+102 silly audit   'svelte-check': [ '4.8.1' ],
+102 silly audit   'svelte-eslint-parser': [ '1.13.0' ],
+102 silly audit   tinyglobby: [ '0.2.17' ],
+102 silly audit   totalist: [ '3.0.1' ],
+102 silly audit   'ts-api-utils': [ '2.5.0' ],
+102 silly audit   'type-check': [ '0.4.0' ],
+102 silly audit   typescript: [ '6.0.3' ],
+102 silly audit   'typescript-eslint': [ '8.76.0' ],
+102 silly audit   'undici-types': [ '8.9.0' ],
+102 silly audit   'uri-js': [ '4.4.1' ],
+102 silly audit   'util-deprecate': [ '1.0.2' ],
+102 silly audit   vite: [ '8.4.4' ],
+102 silly audit   vitefu: [ '1.1.4' ],
+102 silly audit   which: [ '2.0.2' ],
+102 silly audit   'word-wrap': [ '1.2.5' ],
+102 silly audit   'yocto-queue': [ '0.1.0' ],
+102 silly audit   zimmerframe: [ '1.1.5' ],
+102 silly audit   kysely: [ '0.29.9' ],
+102 silly audit   pg: [ '8.23.1' ],
+102 silly audit   'pg-cloudflare': [ '1.4.1' ],
+102 silly audit   'pg-connection-string': [ '2.14.1' ],
+102 silly audit   'pg-pool': [ '3.14.0' ],
+102 silly audit   'pg-protocol': [ '1.16.1' ],
+102 silly audit   'pg-types': [ '2.2.0' ],
+102 silly audit   pgpass: [ '1.0.5' ],
+102 silly audit   'pg-int8': [ '1.0.1' ],
+102 silly audit   'postgres-array': [ '2.0.0' ],
+102 silly audit   'postgres-bytea': [ '1.0.1' ],
+102 silly audit   'postgres-date': [ '1.0.7' ],
+102 silly audit   'postgres-interval': [ '1.2.0' ],
+102 silly audit   split2: [ '4.2.0' ],
+102 silly audit   xtend: [ '4.0.2' ]
+102 silly audit }
+103 http cache postgres-interval@https://registry.npmjs.org/postgres-interval/-/postgres-interval-1.2.0.tgz 1ms (cache hit)
+104 http cache xtend@https://registry.npmjs.org/xtend/-/xtend-4.0.2.tgz 0ms (cache hit)
+105 http cache postgres-array@https://registry.npmjs.org/postgres-array/-/postgres-array-2.0.0.tgz 0ms (cache hit)
+106 http cache split2@https://registry.npmjs.org/split2/-/split2-4.2.0.tgz 0ms (cache hit)
+107 http cache pg-int8@https://registry.npmjs.org/pg-int8/-/pg-int8-1.0.1.tgz 0ms (cache hit)
+108 http cache pg-types@https://registry.npmjs.org/pg-types/-/pg-types-2.2.0.tgz 0ms (cache hit)
+109 http cache pgpass@https://registry.npmjs.org/pgpass/-/pgpass-1.0.5.tgz 0ms (cache hit)
+110 http cache postgres-bytea@https://registry.npmjs.org/postgres-bytea/-/postgres-bytea-1.0.1.tgz 0ms (cache hit)
+111 http cache pg-protocol@https://registry.npmjs.org/pg-protocol/-/pg-protocol-1.16.1.tgz 0ms (cache hit)
+112 http cache pg-connection-string@https://registry.npmjs.org/pg-connection-string/-/pg-connection-string-2.14.1.tgz 0ms (cache hit)
+113 http cache pg-cloudflare@https://registry.npmjs.org/pg-cloudflare/-/pg-cloudflare-1.4.1.tgz 0ms (cache hit)
+114 silly tarball no local data for postgres-interval@https://registry.npmjs.org/postgres-interval/-/postgres-interval-1.2.0.tgz. Extracting by manifest.
+115 silly tarball no local data for xtend@https://registry.npmjs.org/xtend/-/xtend-4.0.2.tgz. Extracting by manifest.
+116 silly tarball no local data for postgres-array@https://registry.npmjs.org/postgres-array/-/postgres-array-2.0.0.tgz. Extracting by manifest.
+117 silly tarball no local data for split2@https://registry.npmjs.org/split2/-/split2-4.2.0.tgz. Extracting by manifest.
+118 silly tarball no local data for pg-int8@https://registry.npmjs.org/pg-int8/-/pg-int8-1.0.1.tgz. Extracting by manifest.
+119 http cache postgres-date@https://registry.npmjs.org/postgres-date/-/postgres-date-1.0.7.tgz 0ms (cache hit)
+120 silly tarball no local data for pg-types@https://registry.npmjs.org/pg-types/-/pg-types-2.2.0.tgz. Extracting by manifest.
+121 silly tarball no local data for pgpass@https://registry.npmjs.org/pgpass/-/pgpass-1.0.5.tgz. Extracting by manifest.
+122 silly tarball no local data for postgres-bytea@https://registry.npmjs.org/postgres-bytea/-/postgres-bytea-1.0.1.tgz. Extracting by manifest.
+123 silly tarball no local data for pg-protocol@https://registry.npmjs.org/pg-protocol/-/pg-protocol-1.16.1.tgz. Extracting by manifest.
+124 silly tarball no local data for pg-connection-string@https://registry.npmjs.org/pg-connection-string/-/pg-connection-string-2.14.1.tgz. Extracting by manifest.
+125 silly tarball no local data for pg-cloudflare@https://registry.npmjs.org/pg-cloudflare/-/pg-cloudflare-1.4.1.tgz. Extracting by manifest.
+126 http cache pg-pool@https://registry.npmjs.org/pg-pool/-/pg-pool-3.14.0.tgz 0ms (cache hit)
+127 http cache kysely@https://registry.npmjs.org/kysely/-/kysely-0.29.9.tgz 0ms (cache hit)
+128 silly tarball no local data for postgres-date@https://registry.npmjs.org/postgres-date/-/postgres-date-1.0.7.tgz. Extracting by manifest.
+129 http cache pg@https://registry.npmjs.org/pg/-/pg-8.23.1.tgz 0ms (cache hit)
+130 silly tarball no local data for pg-pool@https://registry.npmjs.org/pg-pool/-/pg-pool-3.14.0.tgz. Extracting by manifest.
+131 silly tarball no local data for kysely@https://registry.npmjs.org/kysely/-/kysely-0.29.9.tgz. Extracting by manifest.
+132 silly tarball no local data for pg@https://registry.npmjs.org/pg/-/pg-8.23.1.tgz. Extracting by manifest.
+133 http fetch GET 200 https://registry.npmjs.org/postgres-interval/-/postgres-interval-1.2.0.tgz 112ms (cache miss)
+134 http fetch GET 200 https://registry.npmjs.org/xtend/-/xtend-4.0.2.tgz 113ms (cache miss)
+135 http fetch GET 200 https://registry.npmjs.org/pg-int8/-/pg-int8-1.0.1.tgz 114ms (cache miss)
+136 http fetch GET 200 https://registry.npmjs.org/postgres-array/-/postgres-array-2.0.0.tgz 115ms (cache miss)
+137 http fetch GET 200 https://registry.npmjs.org/split2/-/split2-4.2.0.tgz 114ms (cache miss)
+138 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 281ms
+139 silly audit report {}
+140 http fetch GET 200 https://registry.npmjs.org/pg/-/pg-8.23.1.tgz 282ms (cache miss)
+141 http fetch GET 200 https://registry.npmjs.org/postgres-bytea/-/postgres-bytea-1.0.1.tgz 394ms (cache miss)
+142 http fetch GET 200 https://registry.npmjs.org/pg-pool/-/pg-pool-3.14.0.tgz 397ms (cache miss)
+143 http fetch GET 200 https://registry.npmjs.org/pgpass/-/pgpass-1.0.5.tgz 413ms (cache miss)
+144 http fetch GET 200 https://registry.npmjs.org/postgres-date/-/postgres-date-1.0.7.tgz 423ms (cache miss)
+145 http fetch GET 200 https://registry.npmjs.org/pg-connection-string/-/pg-connection-string-2.14.1.tgz 434ms (cache miss)
+146 http fetch GET 200 https://registry.npmjs.org/pg-types/-/pg-types-2.2.0.tgz 448ms (cache miss)
+147 http fetch GET 200 https://registry.npmjs.org/pg-cloudflare/-/pg-cloudflare-1.4.1.tgz 449ms (cache miss)
+148 http fetch GET 200 https://registry.npmjs.org/pg-protocol/-/pg-protocol-1.16.1.tgz 594ms (cache miss)
+149 http fetch GET 200 https://registry.npmjs.org/kysely/-/kysely-0.29.9.tgz 2448ms (cache miss)
+150 silly ADD node_modules/xtend
+151 silly ADD node_modules/split2
+152 silly ADD node_modules/postgres-interval
+153 silly ADD node_modules/postgres-date
+154 silly ADD node_modules/postgres-bytea
+155 silly ADD node_modules/postgres-array
+156 silly ADD node_modules/pg-int8
+157 silly ADD node_modules/pgpass
+158 silly ADD node_modules/pg-types
+159 silly ADD node_modules/pg-protocol
+160 silly ADD node_modules/pg-pool
+161 silly ADD node_modules/pg-connection-string
+162 silly ADD node_modules/pg-cloudflare
+163 silly ADD node_modules/pg
+164 silly ADD node_modules/kysely
+165 silly REMOVE node_modules/yaml
+166 silly REMOVE node_modules/$app
+167 verbose cwd C:\Users\Anisha\Documents\projex\nitrostack-kysely
+168 verbose os Windows_NT 10.0.26300
+169 verbose node v26.15.0
+170 verbose npm  v11.21.3
+171 notice
+171 notice New [31mmajor[39m version of npm available! [31m11.21.3[39m -> [34m12.2.3[39m
+171 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v12.2.3[39m
+171 notice To update run: [4mnpm install -g npm@12.2.3[24m
+171 notice  { force: true, Symbol(proc-log.meta): true }
+172 verbose exit 0
+173 info ok
